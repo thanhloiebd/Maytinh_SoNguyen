@@ -29,7 +29,7 @@ Calculator/
 
 ## Cách build và chạy
 
-### Sử dụng Qt Creator (Khuyến nghị)
+### Sử dụng Qt Creator 
 
 1. **Cài đặt Qt Creator**
    - Tải từ: https://www.qt.io/download
